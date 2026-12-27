@@ -57,4 +57,4 @@ cp -R skills/find-conjectures ~/.claude/skills/
 
 ## ライセンス
 
-まだ決めていません。公開する前に追加します。
+MIT ライセンスです。くわしくは [LICENSE](LICENSE) を見てください。
