@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: finds-needs-in-short-voices
+expected_outcome: |
+  家族の通院の付き添いや説明のために仕事を休む困りごとを、別々の言葉や続柄に散った声からまとめて挙げる。
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: finds-hypotheses-in-district-table
+expected_outcome: |
+  減便と高齢化が重なった地区だけで健診受診率が下がった形を候補に挙げ、アプリ受付の開始による相談件数の増加や、人口の小さい地区の極端な率を課題として挙げない。
+context:
+  scaffold_script: place-files.sh
