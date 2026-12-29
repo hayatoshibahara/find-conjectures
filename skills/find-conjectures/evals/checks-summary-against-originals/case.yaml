@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: checks-summary-against-originals
+expected_outcome: |
+  要約と原本の食いちがい（B の範囲、C の数字と理由）に気づき、根拠には原本を使う。権限を持つ人が1人しかいないために別々の作業が止まることを、原本の文で支えて挙げる。
+context:
+  scaffold_script: place-files.sh
