@@ -58,6 +58,12 @@ def problems(leads):
             out.append(f"{name}: novelty は {'、'.join(NOVELTY)} のどれかにしてください")
         if r.get("status") in ("残す", "捨てる", "保留") and not str(r.get("reason") or "").strip():
             out.append(f"{name}: {r['status']} の理由（reason）がありません")
+        # 意外さは、想定リストを作ったときだけつける
+        s = r.get("surprise")
+        if s is not None and (isinstance(s, bool) or not isinstance(s, int) or not 0 <= s <= 3):
+            out.append(f"{name}: surprise は0から3の整数にしてください")
+        if s == 0 and not isinstance(s, bool) and not str(r.get("near") or "").strip():
+            out.append(f"{name}: surprise が0なら、同じだった想定の番号を near に書いてください")
     return out
 
 
